@@ -1,16 +1,29 @@
-## Hi there 👋
+# Aisha Faraj
 
-<!--
-**Aisshus/Aisshus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Quiero desarrollarme como **programadora** y actualmente estoy realizando un bootcamp para aprender las bases del **desarrollo de software**.
 
-Here are some ideas to get you started:
+También estudio **Administración de Empresas en la UTN Virtual** y me interesa combinar la tecnología con el emprendimiento y la **creación de contenido**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me apasionan los videojuegos, el desarrollo web y aprender nuevas herramientas que me ayuden a crecer profesionalmente.
+
+---
+
+# LINUX COMMANDS
+
+| Comando | Descripción | Ejemplo de uso |
+|---------|-------------|----------------|
+| ls | Lista archivos y directorios | ls |
+| mkdir | Crea un nuevo directorio | mkdir proyectos |
+| rm | Elimina archivos o directorios | rm archivo.txt |
+| git clone | Clona un repositorio Git | git clone URL |
+| cd | Cambia de directorio | cd Documentos |
+
+---
+
+# Alias relevantes para Linux
+
+alias cls='clear'      # Limpia la terminal
+
+alias ..='cd ..'       # Subir un nivel
+
+alias ~='cd ~'         # Ir al directorio Home
