@@ -1,29 +1,41 @@
 # Aisha Faraj
 
-Quiero desarrollarme como **programadora** y actualmente estoy realizando un bootcamp para aprender las bases del **desarrollo de software**.
+Quiero desarrollarme como **programadora** y actualmente estoy realizando un **bootcamp de desarrollo de software**, donde estoy aprendiendo las bases de la programación y desarrollando mis primeros proyectos.
 
-También estudio **Administración de Empresas en la UTN Virtual** y me interesa combinar la tecnología con el emprendimiento y la **creación de contenido**.
+También me interesa combinar la **tecnología, la creatividad y la creación de contenido**. Además de programar, soy **streamer y creadora de contenido**, principalmente relacionado con videojuegos y entretenimiento.
 
-Me apasionan los videojuegos, el desarrollo web y aprender nuevas herramientas que me ayuden a crecer profesionalmente.
+Me apasiona aprender nuevas herramientas, resolver problemas y seguir creciendo profesionalmente dentro del mundo del **desarrollo de software**.
 
 ---
 
-# LINUX COMMANDS
+# Sobre mí
+
+- 💻 Actualmente aprendiendo **desarrollo de software**
+- 📚 Realizando un **bootcamp de programación**
+- 🎮 Streamer y creadora de contenido
+- 🌐 Interesada en **desarrollo web**
+- 🚀 Creando proyectos para seguir practicando
+- 🧠 Siempre aprendiendo nuevas tecnologías
+
+---
+
+# Linux Commands
 
 | Comando | Descripción | Ejemplo de uso |
-|---------|-------------|----------------|
-| ls | Lista archivos y directorios | ls |
-| mkdir | Crea un nuevo directorio | mkdir proyectos |
-| rm | Elimina archivos o directorios | rm archivo.txt |
-| git clone | Clona un repositorio Git | git clone URL |
-| cd | Cambia de directorio | cd Documentos |
+|---|---|---|
+| `ls` | Lista archivos y directorios | `ls` |
+| `mkdir` | Crea un nuevo directorio | `mkdir proyectos` |
+| `rm` | Elimina archivos o directorios | `rm archivo.txt` |
+| `git clone` | Clona un repositorio Git | `git clone URL` |
+| `cd` | Cambia de directorio | `cd Documentos` |
 
 ---
 
 # Alias relevantes para Linux
 
-alias cls='clear'      # Limpia la terminal
+```bash
+alias cls='clear'    # Limpia la terminal
 
-alias ..='cd ..'       # Subir un nivel
+alias ..='cd ..'     # Subir un nivel
 
-alias ~='cd ~'         # Ir al directorio Home
+alias ~='cd ~'       # Ir al directorio Home
